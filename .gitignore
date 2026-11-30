@@ -1,0 +1,11 @@
+node_modules/
+dist/
+test-results/
+*.tsbuildinfo
+*.log
+.env*
+!.env.example
+*.db*
+*.sqlite*
+.data/
+.openai/

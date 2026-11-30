@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fa">
+  <meta name="description" content="Explore C# object-oriented programming through explanations, clickable visual models, and guided code simulations.">
+  <title>Object Lab · C# Learning Studio</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%232e514d'/%3E%3Cpath d='m32 13 18 10v20L32 53 14 43V23Z' fill='none' stroke='%23fff' stroke-width='3'/%3E%3Cpath d='m14 23 18 10 18-10M32 33v20' fill='none' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="lessons.js" defer></script>
+  <script src="design-lessons.js" defer></script>
+  <script src="design-lab.js" defer></script>
+  <script src="curriculum.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#lesson-title">Skip to lesson</a>
+  <aside class="sidebar" aria-label="Course navigation">
+    <a class="brand" href="#objects" aria-label="Object Lab home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="m16 3 12 7v13l-12 7-12-7V10Z M4 10l12 7 12-7 M16 17v13"/></svg></span>
+      <span>object<span class="brand-light">lab</span><small>THE C# LEARNING STUDIO</small></span>
+    </a>
+    <div class="course-label"><span class="course-chip">CS 26/L</span><span>Learning prototype</span></div>
+    <div class="nav-caption">COURSE OUTLINE <span>WEEKS 1–9</span></div>
+    <div class="nav-tools"><span class="nav-key"><i class="nav-status ready"></i> Lesson <i class="nav-status"></i> Outline</span><div><button data-nav-command="expand" aria-label="Expand all navigation sections">Expand</button><span> / </span><button data-nav-command="collapse" aria-label="Collapse all navigation sections">Collapse</button></div></div>
+    <nav id="topic-nav" aria-label="Syllabus topics"></nav>
+    <div class="sidebar-bottom">
+      <div class="progress-label"><span>Your exploration</span><strong id="progress-count">0 / 7</strong></div>
+      <div class="progress-track"><div id="progress-fill"></div></div>
+      <p id="coverage-note">7 interactive lessons available</p>
+      <div class="local-status"><span></span> Works from your downloaded copy</div>
+    </div>
+  </aside>
+  <div class="page-shell">
+    <header class="topbar">
+      <button class="icon-button mobile-menu" id="menu-toggle" aria-label="Open topic navigation" aria-expanded="false">☰</button>
+      <div class="breadcrumb">Software Development Fundamentals <span>/</span> <strong>OOP Concepts</strong></div>
+      <div class="top-actions"><span class="prototype-label">PROTOTYPE</span><button class="text-button" id="help-button" aria-label="How to explore"><span class="help-label">How to explore</span><span class="help-arrow" aria-hidden="true">↗</span><span class="help-compact" aria-hidden="true">?</span></button><button class="outline-button" id="focus-button" aria-pressed="false"><span aria-hidden="true">⛶</span> Focus view</button></div>
+    </header>
+    <main id="main-content"></main>
+    <footer class="site-footer"><span>OBJECT LAB <span class="footer-dot">·</span> C# Software Development Fundamentals</span><span>Explore the idea. Explain what changed.</span></footer>
+  </div>
+  <dialog id="help-dialog" aria-labelledby="help-title">
+    <div class="dialog-top"><span class="eyebrow">A QUICK TOUR</span><button class="icon-button" id="close-help" aria-label="Close instructions">✕</button></div>
+    <h2 id="help-title">Click. Observe. Explain.</h2>
+    <p>Expand a week block, then a main topic, and select a subtopic. Filled dots indicate available lessons; hollow dots indicate syllabus outlines whose full lesson content has not yet been added.</p>
+    <ol><li><strong>Predict</strong> what will happen before you click.</li><li><strong>Explore</strong> with the buttons and clickable objects.</li><li><strong>Explain</strong> the result using the highlighted C# code.</li></ol>
+    <p><strong>For class:</strong> Focus view gives the lesson more space on a projector. All controls also work with a keyboard.</p>
+    <p><strong>Offline:</strong> Extract the complete offline download and keep all its files together, including the two design lesson scripts. Open index.html in your browser. No internet or installation is needed for these activities.</p>
+    <div class="simulation-note">These are guided visual simulations of selected C# examples, not a C# compiler. Run the corresponding programs in your C# development environment for actual compilation and execution.</div>
+    <button class="primary-button" id="start-exploring">Start exploring <span aria-hidden="true">→</span></button>
+  </dialog>
+  <noscript>This interactive lesson needs JavaScript enabled. All scripts are included locally; an internet connection is not required.</noscript>
+</body>
+</html>
