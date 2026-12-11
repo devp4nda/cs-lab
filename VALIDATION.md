@@ -46,7 +46,7 @@ Storage coverage includes persistence of all record categories, serialized rapid
 
 - Select hosting under the user's/school's control, deploy at a stable HTTPS origin root, then verify headers, installation, offline navigation, and updates there.
 - Native OS installation and a full browser-process restart were not exercised in the in-app browser; reload and fresh-tab reopening were exercised.
-- Physical Predator Helios 16 → HDMI → projector readability/operation must be checked on the actual equipment.
+- Physical laptop → HDMI → projector readability/operation must be checked on the actual equipment.
 - Other target browsers, iOS/Android installation behavior, actual storage eviction, and school-managed browser policies need checks on those devices if they are supported.
 - A .NET SDK was unavailable, so the displayed C# programs were not compiled on this machine. The app remains a guided simulation, with intentional error examples labeled as such.
 - No student accounts, production records, backend/database services, assessment submissions, synchronization, or public hosting are present.

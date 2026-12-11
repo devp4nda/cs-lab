@@ -1,6 +1,6 @@
 # C/S Lab
 
-An offline-capable C# instructional PWA for CS 26/L, Software Development Fundamentals. Designed primarily for a teacher presenting from a Predator Helios 16 through HDMI to a projector, with optional independent student review.
+An offline-capable C# instructional PWA for CS 26/L, Software Development Fundamentals. Designed primarily for an instructor presenting from a laptop through HDMI to a projector, with optional independent student review.
 
 ## Included in release 1
 
